@@ -25,3 +25,8 @@ O projeto foi estruturado de forma limpa e modular utilizando as seguintes tecno
 - 🧭 **Menu de Navegação Suave:** Âncoras configuradas via CSS (`scroll-behavior: smooth`) para transição fluida entre as seções.
 - 🎨 **Dark Mode Nativo:** Identidade visual sofisticada construída sobre uma paleta de cores escuras para destacar as imagens dos produtos.
 - 📱 **Design Responsivo:** Adaptado para diferentes tamanhos de tela (desktop, tablets e smartphones).
+
+## Como rodar a aplicação
+
+Você pode ver o projeto em funcionamento através do link abaixo:
+👉 [Acessar o projeto ao vivo](https://lucasbonner6.github.io/PizzaHash/)
